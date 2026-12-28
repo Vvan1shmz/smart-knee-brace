@@ -2,6 +2,7 @@
 
 > 第二版，2026-12-27，按评审意见修改。由 AI 检索和摘录，**队员尚未阅读，不能在报告里写成"我们读过"**。
 > 本项目是训练辅助，以下内容不构成医疗诊断依据，也不证明本项目的护膝能预防损伤。
+> 2026-12-28 AI 补了第 6、18、25、28、31、37 条的作者或期刊信息，并把优先读的第 3、8、10、25、29、30、32、33 条重新和网页对了一遍（第 29 条只有摘要，第 3、33 条的页面没有读到末尾）。这不代替队员读原文。
 > 第 1–24 条编号不变，新增第 25–39 条。主动作暂按"急停变向"、第二动作按"双脚跳跃落地"整理，等队员确定。
 
 ## 怎么核对
@@ -124,7 +125,7 @@
 - 核对：待队员核对
 
 ### 6. 90° 变向时的膝关节接触力 [全文页]
-- Cassiolas G 等，2023，DOI 10.3390/bioengineering10020179（期刊名由 DOI 推断为 Bioengineering，请核对）
+- Cassiolas G 等，2023，Bioengineering 10(2):179（期刊名和卷期由 DOI 和文中图片编号推断）。DOI 10.3390/bioengineering10020179
 - 链接：[PMC9952676](https://pmc.ncbi.nlm.nih.gov/articles/PMC9952676)
 - 原文写明：31 名运动员做 90° 变向和减速，用动作捕捉加模型估算；初始制动阶段外侧间室受力明显上升。
 - 原文摘录："loading imbalance in knee compartments determines overstress in articular soft tissues (ligaments and cartilage)"
@@ -229,7 +230,7 @@
 - 核对：待队员核对
 
 ### 18. 固定方式对 IMU 误差的影响 [全文页]
-- Weber JG 等，2024，DOI 10.3390/bioengineering11100976（期刊名由 DOI 推断，请核对）
+- Weber JG 等，2024，Bioengineering 11(10):976（期刊名和卷期由 DOI 和文中图片编号推断）。DOI 10.3390/bioengineering11100976
 - 链接：[PMC11505205](https://pmc.ncbi.nlm.nih.gov/articles/PMC11505205/)
 - 原文写明：30 人 40 膝，跑步机走路；直接贴皮肤的原始误差外展 3.9°、旋转 6.5°，用绑带支架固定时更小。
 - 原文摘录："skin-mounted IMU-based angles displayed mean root-mean-square errors (RMSEs) up to 6.5°"
@@ -292,9 +293,9 @@
 ## 八、青少年足球中的 IMU 研究（第二版新增）
 
 ### 25. 青少年球员变向时的小腿 IMU [全文页]
-- Alanen A 等（名字缩写请核对），2023，Biomechanics 3(1):155–165。DOI 10.3390/biomechanics3010014
+- Alanen AM 等，2023，Biomechanics 3(1):155–165。DOI 10.3390/biomechanics3010014
 - 链接：[MDPI](https://www.mdpi.com/2673-7078/3/1/14)
-- 原文写明：32 名 U15–U17 球员，比较受伤和未受伤球员小腿加速度峰值在赛季中的变化。校正多重比较后，差异**不再显著**；同一人多次测试的波动很大。
+- 原文写明：32 名 U15–U17 球员，比较受伤和未受伤球员小腿加速度峰值在赛季中的变化。校正多重比较后，差异**不再显著**（正文说的“显著”用的是校正前的 p 值，校正后为 0.14 和 0.5，见原文表 2）；同一人多次测试的波动很大。
 - 局限：没有评估发育程度，没有控制助跑速度，受伤组小而杂。
 - 我们的推断：与本项目最接近。它提示我们要记录速度，并报告同一人的重复波动，不能用一个峰值判断风险。
 - 核对：待队员核对
@@ -315,8 +316,9 @@
 - 核对：待队员核对
 
 ### 28. 实验室与球场变向动作的差别 [仅摘要]
-- 作者名未核到，**待队员补**；2023，European Journal of Sport Science 23(5):859–868。DOI 10.1080/17461391.2022.2064771
+- Di Paolo S 等，2023，European Journal of Sport Science 23(5):859–868。DOI 10.1080/17461391.2022.2064771
 - 链接：[PubMed 35400311](https://pubmed.ncbi.nlm.nih.gov/35400311/)
+- 标题：Comparing lab and field agility kinematics in young talented female football players: Implications for ACL injury prevention（作者和标题来自[图书馆目录页](https://searchworks.jioinstitute.edu.in/articles/edsair__edsair.doi.dedup.....3f8f64ad2f9e7f26dbff55dfaa1333d2)）
 - 原文写明（转述摘要）：28 名女球员在球场上的屈伸活动范围更小，落地和承重阶段差别最大。
 - 核对：待队员核对
 
@@ -339,7 +341,7 @@
 - 核对：待队员核对
 
 ### 31. 大腿和小腿角速度能代表什么 [全文页]
-- Jones HSR 等，2022，DOI 10.3390/s22239286（期刊名由 DOI 推断为 Sensors，请核对）
+- Jones HSR 等，2022，Sensors 22(23):9286（期刊名和卷期由 DOI 和文中图片编号推断）。DOI 10.3390/s22239286
 - 链接：[PMC9740759](https://pmc.ncbi.nlm.nih.gov/articles/PMC9740759/)
 - 原文写明：小腿角速度曲线下面积与膝活动范围相关性强（双脚跳落 0.774，90° 变向 0.704）；变向时与膝力矩变化的相关**不显著**。小腿比大腿的相关性更强。
 - 局限：全为男性，在实验室做；制动阶段靠测力台划分，球场上没有。
@@ -362,7 +364,7 @@
 - 核对：待队员核对
 
 ### 37. 每条腿两个 IMU 测双脚跳落 [全文页]
-- Ajdaroski M 等，2020，DOI 10.3390/s20061747（期刊名由 DOI 推断为 Sensors，请核对）
+- Ajdaroski M 等，2020，Sensors 20(6):1747。DOI 10.3390/s20061747
 - 链接：[PMC7147162](https://pmc.ncbi.nlm.nih.gov/articles/PMC7147162)
 - 原文写明：屈伸误差 8.11°（相关 0.58），内扣方向 4.61°（相关仅 0.25），旋转 4.60°（相关 0.49）。
 - 原文摘录："Wearable sensors cannot be rigidly fixed to the bone and motion artifact may have occurred."
@@ -378,6 +380,7 @@
 - 原文写明：18 篇研究的综述；动作后反馈加上动作提示，保持效果最好，再加同步反馈没有明确好处。
 - 原文摘录："difficult for athletes to use concurrent augmented feedback to learn changes in a rapid movement"
 - 局限：只有 7 篇测了保持效果；没有研究检验比赛中的效果，也没有证明减少受伤。
+- 引用注意：“快速动作中很难利用同步反馈”只是由其中**两项**研究得出；保持最好的是“动作提示加动作后反馈”的组合，不能写成“动作后反馈单独就最好”。
 - 我们的推断：支持以训练后复盘为主。但这里的"动作后"多指**每次动作后马上**，不是整场训练后，两者不能画等号。
 - 核对：待队员核对
 
