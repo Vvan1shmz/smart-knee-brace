@@ -67,6 +67,7 @@ smart-knee-brace/
   hardware/
     bom.md                  ← 采购清单
     notes.md                ← 佩戴位置与标定提示
+  images/                   ← 选件和购物车原图，说明见 images/README.md
   engineering-notes/        ← 工程笔记，分 8 个部分，含当前进度
 ```
 
